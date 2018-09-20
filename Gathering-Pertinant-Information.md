@@ -90,23 +90,19 @@ The machine folds T-shirt and this way prepares it for packing. Designed, constr
 
 
 # TABLE.1.INFORMATION COLLECTED FROM VARIOUS SOURCES[1][1.1]
-Sl. No.|         Components or parts used |	        Mechanism/working principle identified| 	       Links
+| Sl. No.| Components or parts used | Mechanism/working principle identified | Links |
+| --- | --- | --- | --- |
+|    | Electronics  / Mechanical|     |     |
+| 1 | None / Carton flaps | Folding | 3 |
+| 2 |  Motors, wires, cables  /	  Rods  |  Chain and belt |  >10  |
+| 3 | Motors, wires, cables / Plastic boards| Hinges| 7 | 
+| 4 | Motors, wires, cables / Plastic boards | Hinges| >6|
+| 5 | None / Gears, levers, wooden flaps |  Folding, gears transmission| 6 |
+| 6 | None / Metal board  |  Manual folding| 0 |
+| 7 |  Motors, wires, cables /  Boards | Motor operation | >6 |
 
-	        Electronics  |   Mechanical|
-		
-1|	             None|   Carton flaps |	                         Folding      |          3
-
-2 |  Motors, wires, cables|	    Rods  |                      Chain and belt       |	        >10
-
-3  | Motors, wires, cables|  Plastic boards|                                     Hinges|         7
-
-4  | Motors, wires, cables|  Plastic boards|	                                Hinges|        	>6
-
-5|	            None |Gears, levers, wooden flaps|	   Folding, gears transmission|	         6
-
-6|	            None |    Metal board  |                            Manual folding|	         0
-
-7|  Motors, wires, cables|	     Boards|	                       Motor operation|	        >6
+ 
+Fig 8 : Veil Folded and hanged with the help of knot.
 
 
 # DIRECT SOLUTIONS
