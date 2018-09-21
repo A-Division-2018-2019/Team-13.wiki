@@ -17,3 +17,5 @@
 
 ## Design 5 :-
 ![image](https://user-images.githubusercontent.com/42385089/45892545-0f341780-bde6-11e8-969d-24a760253167.png)
+
+## Design 6 :-
