@@ -69,8 +69,9 @@ Using the Woodworking skills Izzy Swan designed and built this clothes folding m
 
 6.	
 
- 
+![image](https://user-images.githubusercontent.com/42385089/45886693-67175200-bdd7-11e8-95d0-32b5d0e7336f.png) 
          Fig.6.VEIT 3610 Shirt folding Machine
+
 This equipment is ideally suited for manufactures of ready to wear men's shirts as well for commercial dry cleaners.
 
 7.	
