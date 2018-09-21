@@ -32,21 +32,26 @@
 |Design 3:- Rolling veil|
 |-             |
 |Design 4:- Alternate folding pattern|
+|-             |
+|Design 5:- swirling |
+|-             |
+|Design 6:- Rectangular rolling |
 
 ### PUGH CHART:-
-|Objectives| design 1| design 2 | design 3 | design 4 |
-|---|---|---|---|---|
-|User friendly| Datum| 0 | + | - |
-|Safety| Datum| + | + | -|
-|Fold veil neatly| Datum | -- | + | 0 |
-|Cost effective| Datum | + | 0 | - |
-|Portable| Datum| 0 | 0 | + |
-|Semi-automated| Datum | - | + | + |
-|+ Score| 0 | 15 | 29 | 11 |
-|- Score| 0 | 19 | 0 | 24 |
-|Total | 0 | -4 | 29 | -13 |
 
-The best concept is __Design-3__
+|Objectives| design 1| design 2 | design 3 | design 4 | design 5 | design 6 |
+|---|---|---|---|---|---|---|
+|User friendly| Datum| 0 | + | - | 0 | 0|
+|Safety| Datum| + | + | - | 0 | + |
+|Fold veil neatly| Datum | -- | + | 0 | + | -- |
+|Cost effective| Datum | + | 0 | - | - | + |
+|Portable| Datum| 0 | 0 | + | - | + |
+|Semi-automated| Datum | - | + | + | + | 0 |
+|+ Score| 0 | 15 | 29 | 11 | 12 | 21 |
+|- Score| 0 | 19 | 0 | 24 | 13 | 14 |
+|Total | 0 | -4 | 29 | -13 | -1 | -14 |
+
+The best concept is _**__Design-3__**_
 
 ### Justifications:-
 
@@ -70,7 +75,7 @@ The best concept is __Design-3__
 |    | Safety | 8 |Because it will not harm our hand|
 |    | Fold veil neatly|7 | It will roll veil neatly by itself in one stretch|
 | 3  | Cost effective| 0|Because it may cost same as design 1|
-|    | Portable| 0 |It may weigh same as dasign 1|
+|    | Portable| 0 |It may weigh same as design 1|
 |    | Semi-automated|5|Because it rolls veil by itself|
 |----|-----------------|----|--------------------------|
 |    | User friendly|-9|Because it is difficult to place veil correctly|
@@ -79,3 +84,17 @@ The best concept is __Design-3__
 | 4  | Cost effective| -7|It may cost more because complex folding frames need to be used|
 |    | Portable| 6| It may weigh less if plastic frames are used|
 |    |Semi-automated|5| Because once we place veil it will fold automatically|
+|----|---------------------------------|----|----------|
+|    | User friendly|0| Because the placing mechanism is same as datum|
+|    | Safety |0| Here also we have to place the same way|
+|    | Fold veil neatly|7|Swirling is more neat folding method for veil than datum |
+| 5  | Cost effective |-7|Because cost of devices used may be high|
+|    | Portable |-6| Because of many motors and other devices it may weigh high|
+|    |Semi automated|5|Because it will do all swirling and placing operation by  itself|
+|----|--------------------------|-------|---------------|
+|    | User friendly|0 |Because placing veil takes same effort as in datum|
+|    | Safety|8| Because we have to just place veil on the platform|
+|    | Fold veil neatly|-14|Because when flaps fold it will not assure that veil will fold properly along with it|
+| 6  | Cost effective|7| Because no much complex mechanism used  in this|
+|    | Portable| 6| Because flaps will not weigh much|
+|    | Semi-automated|0|Because datum and this design are same in this case| 
