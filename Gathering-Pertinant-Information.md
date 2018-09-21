@@ -44,7 +44,7 @@ Fig.2.Automated cloth folding machine[2]
 A California tech start up developed the FoldiMate , but it won't fold all your laundry. It doesn't fold large items, like linens, or small items, like socks or underwear. Convenience comes at a cost. The team hasn't set a final price but lists its target price between $700 and $850.
 
 3.	
- 
+ ![image](https://user-images.githubusercontent.com/42385089/45885634-8f518180-bdd4-11e8-845e-d6e6c22a5140.png)
            Fig.3.Fully Automated Pricey Machine[3][3.1]
            
            Fig.3.Fully Automated Pricey Machine[3][3.2]
