@@ -4,3 +4,4 @@
 
  ##   Design 2 :-
 ![image](https://user-images.githubusercontent.com/42385089/45891214-a39c7b00-bde2-11e8-8a36-261a9d9a6c2e.png)
+![image](https://user-images.githubusercontent.com/42385089/45891404-1f96c300-bde3-11e8-821e-b7f87822e5ee.png)
