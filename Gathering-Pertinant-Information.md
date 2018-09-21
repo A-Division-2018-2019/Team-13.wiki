@@ -4,27 +4,27 @@
 
 |EXISTING SOLUTIONS | 2 |
 
-LIST OF COMPONENTS & SUB-COMPONENTS | 5
+|LIST OF COMPONENTS & SUB-COMPONENTS | 5
 
-TABLE.1.INFORMATION COLLECTED FROM VARIOUS SOURCES[1][1.1] | 5
+|TABLE.1.INFORMATION COLLECTED FROM VARIOUS SOURCES[1][1.1] | 5
 
-DIRECT SOLUTIONS | 6
+|DIRECT SOLUTIONS | 6
 
-OBSERVATION | 6
+|OBSERVATION | 6
 
-COST ESTIMATION | 7
+|COST ESTIMATION | 7
 
-REFERENCES | 7
+|REFERENCES | 7
 
-JOURNAL | 8
+|JOURNAL | 8
 
-BLACK BOX REPRESENTATION | 9
+|BLACK BOX REPRESENTATION | 9
 
-USE CASE DIAGRAM | 9
+|USE CASE DIAGRAM | 9
 
-USER SYSTEM INTERACTION | 10
+|USER SYSTEM INTERACTION | 10
 
-GLASS BOX REPRESENTATION | 11
+|GLASS BOX REPRESENTATION | 11
 
 # NEED STATEMENT 3 (TEAM - 13)
 It is generally seen during festivals and special occasions that all the clothing shops are very crowded. The salesman and the labours find it difficult to entertain all the customers as organizing the clothes simultaneously is a tedious task. Propose a solution for this problem.
@@ -32,7 +32,7 @@ It is generally seen during festivals and special occasions that all the clothin
 
 # Existing Solutions
 1. 	
- 
+   ![image](https://user-images.githubusercontent.com/42385089/45884849-8fe91880-bdd2-11e8-94ab-32690e8ac3c6.png)
 Fig.1.Handmade cloth folding machine[1]
 
  A handmade device is made to fold any clothes (including shirts, T-shirts, sweaters, trousers, linen and towels) fast and carefully. That's a significant time saving device. It will really take less than 3 seconds. Handmade device is easy to use: you should put clothes on the board, and just fold it for a few times. Using the handmade clothes folding board at home you'll get equal piles, and volume of the clothes will decrease due to release of air. Folding board is made of a carton box.
