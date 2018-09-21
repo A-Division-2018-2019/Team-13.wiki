@@ -18,4 +18,5 @@
 ## Design 5 :-
 ![image](https://user-images.githubusercontent.com/42385089/45892545-0f341780-bde6-11e8-969d-24a760253167.png)
 
-## Design 6 :-
+## Design 6 :- 
+![image](https://user-images.githubusercontent.com/42385089/45894568-5cb38300-bdec-11e8-8b04-6757623ea569.png)
