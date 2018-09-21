@@ -138,7 +138,7 @@ Example:- https://www.amazon.com/   (Amazon Market).
    Description :-  MiracleFold Laundry Folder Clothes T-Shirts Pants Towels
                            Organizer Fast Easy and Fun Time Saver (Blue)
 
- 
+ ![image](https://user-images.githubusercontent.com/42385089/45887544-99c24a00-bdd9-11e8-8a00-a288216eb008.png)
                   Fig.9.Handmade Cloth Folding on Amazon
 3.	There are no such cloth folding machines in our college campus.
 4.	Khadi Gram Udyog situated at Hubli which supplies Indian flag all over India has the machine for folding large fabrics but not household clothes.
