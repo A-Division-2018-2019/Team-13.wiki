@@ -38,7 +38,7 @@ Fig.1.Handmade cloth folding machine[1]
  A handmade device is made to fold any clothes (including shirts, T-shirts, sweaters, trousers, linen and towels) fast and carefully. That's a significant time saving device. It will really take less than 3 seconds. Handmade device is easy to use: you should put clothes on the board, and just fold it for a few times. Using the handmade clothes folding board at home you'll get equal piles, and volume of the clothes will decrease due to release of air. Folding board is made of a carton box.
 
 2.	
- 
+ ![image](https://user-images.githubusercontent.com/42385089/45885196-67ade980-bdd3-11e8-901a-80742ce1bee2.png)
 Fig.2.Automated cloth folding machine[2]
 
 A California tech start up developed the FoldiMate , but it won't fold all your laundry. It doesn't fold large items, like linens, or small items, like socks or underwear. Convenience comes at a cost. The team hasn't set a final price but lists its target price between $700 and $850.
