@@ -108,7 +108,7 @@ Fig 8 : Veil Folded and hanged with the help of knot.
 # DIRECT SOLUTIONS
 
 
-1.	Buying a ready-made machine from market.
+1.	Machines are availaible in market such as foldimate.
  
 ![](https://uncrate.com/foldimate-clothes-folding-machine/)
 
@@ -116,7 +116,7 @@ Fig.8.Foldimate Cloth Folding Machine[8]
 Image courtesy;https://uncrate.com/foldimate-clothes-folding-machine/
 
 
-2.	Affording more labours in the shop.
+
 
 
 # OBSERVATION
