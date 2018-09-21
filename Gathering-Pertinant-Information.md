@@ -62,8 +62,9 @@ High productivity, efficiency, accurate folds, cost saving and excellent cost x 
  ![image](https://user-images.githubusercontent.com/42385089/45886297-72b64900-bdd6-11e8-9623-2a63adc5b9b3.png)
  
            Fig.5. Home made wooden cloth folding machine[5][5.1]
- 
+ ![image](https://user-images.githubusercontent.com/42385089/45886531-01c36100-bdd7-11e8-9915-c88d1171df35.png)
            Fig.5. Home made wooden cloth folding machine[5][5.2]
+
 Using the Woodworking skills Izzy Swan designed and built this clothes folding machine to make it fun for his kids to fold their clothes. Not only fun but it will fold any t- shirt, pants, or shorts in under 2 seconds.
 
 6.	
