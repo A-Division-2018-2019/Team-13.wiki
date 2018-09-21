@@ -75,8 +75,9 @@ Using the Woodworking skills Izzy Swan designed and built this clothes folding m
 This equipment is ideally suited for manufactures of ready to wear men's shirts as well for commercial dry cleaners.
 
 7.	
- 
+![image](https://user-images.githubusercontent.com/42385089/45886853-cb3a1600-bdd7-11e8-8ecb-c05312d008c1.png) 
          Fig.7.Pnematic automatic T-shirt Folder
+
 The machine folds T-shirt and this way prepares it for packing. Designed, constructed and produced by KMS ENGINEERING Ltd. Plovdiv, Bulgaria, European Union(EU).
 
 
