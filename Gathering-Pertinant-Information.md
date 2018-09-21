@@ -105,7 +105,7 @@ The machine folds T-shirt and this way prepares it for packing. Designed, constr
 | 6 | None / Metal board  |  Manual folding| 0 |
 | 7 |  Motors, wires, cables /  Boards | Motor operation | >6 |
 
- 
+![image](https://user-images.githubusercontent.com/42385089/45887016-3e438c80-bdd8-11e8-8ad6-dbc8a14f16a7.png) 
 Fig 8 : Veil Folded and hanged with the help of knot.
 
 
