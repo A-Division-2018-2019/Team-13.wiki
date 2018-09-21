@@ -32,7 +32,7 @@ It is generally seen during festivals and special occasions that all the clothin
 
 # Existing Solutions
 1. 	
-   ![image](https://user-images.githubusercontent.com/42385089/45884849-8fe91880-bdd2-11e8-94ab-32690e8ac3c6.png)
+ ![image](https://user-images.githubusercontent.com/42385089/45884849-8fe91880-bdd2-11e8-94ab-32690e8ac3c6.png)
 Fig.1.Handmade cloth folding machine[1]
 
  A handmade device is made to fold any clothes (including shirts, T-shirts, sweaters, trousers, linen and towels) fast and carefully. That's a significant time saving device. It will really take less than 3 seconds. Handmade device is easy to use: you should put clothes on the board, and just fold it for a few times. Using the handmade clothes folding board at home you'll get equal piles, and volume of the clothes will decrease due to release of air. Folding board is made of a carton box.
@@ -54,12 +54,12 @@ The first option is a program for stacking and easy gathering of the folded clot
 The second option is a program for easy packaging of the garment in a bag.
 
 4.	
-     ![image](https://user-images.githubusercontent.com/42385089/45886165-0e938500-bdd6-11e8-934a-d03912cd531f.png)
+ ![image](https://user-images.githubusercontent.com/42385089/45886165-0e938500-bdd6-11e8-934a-d03912cd531f.png)
 		       Fig.4.Automatic t-shirt folding machine
 High productivity, efficiency, accurate folds, cost saving and excellent cost x benefit ratio are only a few of the benefits this folding machine is capable of, which already is a reference in the market. With its operation fully automatic, the MDM 280- only requires the operator to feed the workpieces in, thus requiring much less labour and offering a much faster process.
 
 5.	
-
+ ![image](https://user-images.githubusercontent.com/42385089/45886297-72b64900-bdd6-11e8-9623-2a63adc5b9b3.png)
  
            Fig.5. Home made wooden cloth folding machine[5][5.1]
  
