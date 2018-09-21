@@ -142,7 +142,7 @@ Example:- https://www.amazon.com/   (Amazon Market).
                   Fig.9.Handmade Cloth Folding on Amazon
 3.	There are no such cloth folding machines in our college campus.
 4.	Khadi Gram Udyog situated at Hubli which supplies Indian flag all over India has the machine for folding large fabrics but not household clothes.
- 
+![image](https://user-images.githubusercontent.com/42385089/45887743-10f7de00-bdda-11e8-8b36-fa068174bfde.png) 
                  Fig.10.Long Fabric Folding Machine
 5.	Large shops like Gangavati Silk Palace, Preeti Silks. etc hire labours for folding clothes.
 
