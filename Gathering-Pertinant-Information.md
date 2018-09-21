@@ -46,8 +46,9 @@ A California tech start up developed the FoldiMate , but it won't fold all your 
 3.	
  ![image](https://user-images.githubusercontent.com/42385089/45885634-8f518180-bdd4-11e8-845e-d6e6c22a5140.png)
            Fig.3.Fully Automated Pricey Machine[3][3.1]
-           
+ ![image](https://user-images.githubusercontent.com/42385089/45885993-844b2100-bdd5-11e8-8111-5de5d7dc6939.png)          
            Fig.3.Fully Automated Pricey Machine[3][3.2]
+
 The automatic folding machine FX-23 folds clothes quickly, silently and with precision. It functions independently and requires 1 operator. It is designed to fold t-shirts, sweatshirts, sweaters, undershirts, etc. It can be very easily adjusted for the various sizes and types of clothes so that the best desired folding is achieved. The FX-23, apart from the automatic folding, also offers two important options after the garment has been folded.
 The first option is a program for stacking and easy gathering of the folded clothes.
 The second option is a program for easy packaging of the garment in a bag.
