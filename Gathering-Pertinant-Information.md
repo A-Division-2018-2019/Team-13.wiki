@@ -112,14 +112,20 @@ Fig 8 : Veil Folded and hanged with the help of knot.
 # DIRECT SOLUTIONS
 
 
-1.	Machines are availaible in market such as foldimate.
+1.	
+Machines are availaible in market such as foldimate.
  
 ![](https://uncrate.com/foldimate-clothes-folding-machine/)
+![image](https://user-images.githubusercontent.com/42385089/45887189-b316c680-bdd8-11e8-87fe-01eaa86b6603.png)
 
 Fig.8.Foldimate Cloth Folding Machine[8]
+
 Image courtesy;https://uncrate.com/foldimate-clothes-folding-machine/
 
 
+
+2.	
+MiracleFold Laundry Folder Clothes T-Shirts Pants Towels.
 
 
 
