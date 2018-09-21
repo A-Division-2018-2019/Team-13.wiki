@@ -54,7 +54,7 @@ The first option is a program for stacking and easy gathering of the folded clot
 The second option is a program for easy packaging of the garment in a bag.
 
 4.	
- 
+     ![image](https://user-images.githubusercontent.com/42385089/45886165-0e938500-bdd6-11e8-934a-d03912cd531f.png)
 		       Fig.4.Automatic t-shirt folding machine
 High productivity, efficiency, accurate folds, cost saving and excellent cost x benefit ratio are only a few of the benefits this folding machine is capable of, which already is a reference in the market. With its operation fully automatic, the MDM 280- only requires the operator to feed the workpieces in, thus requiring much less labour and offering a much faster process.
 
