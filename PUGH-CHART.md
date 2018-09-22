@@ -1,7 +1,6 @@
 **Below are the identified and prioritised objectives**
-
-|1. User friendly|
 |   ----   |
+|1. User friendly|
 |2. Safety|
 |3. Fold veil neatly|
 |4. Cost effective|
