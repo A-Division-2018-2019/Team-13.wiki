@@ -1,18 +1,15 @@
 **Below are the identified and prioritised objectives**
 
-|1.User friendly|
-| -   |
-|2.Safety|
-| -   |
-|3.Fold veil neatly|
-| -   |
-|4.Cost effective|
-|  -        |
-|5.Portable|
-|  -        |
-|6.Semi-automated|
+|1. User friendly|
+|   ----   |
+|2. Safety|
+|3. Fold veil neatly|
+|4. Cost effective|
+|5 .Portable|
+|6. Semi-automated|
 
-### Assign weightage for the stated objectives:-
+
+**Assign weightage for the stated _objectives_**
 
 | objectives | weightage |
 | --- | --- |
@@ -23,21 +20,22 @@
 | Portable | 6 |
 | Semi-automated | 5 |
 
-### Designs:-
+
+
+
+ ***_Designs_***
 
 |Design 1:- Twisting veil.|
-|-             |
+|          -             |
 |Design 2:- Flap folding veil|
-|-             |
 |Design 3:- Rolling veil|
-|-             |
 |Design 4:- Alternate folding pattern|
-|-             |
 |Design 5:- swirling |
-|-             |
 |Design 6:- Rectangular rolling |
 
-### PUGH CHART:-
+
+
+**PUGH CHART**
 
 |Objectives| design 1| design 2 | design 3 | design 4 | design 5 | design 6 |
 |---|---|---|---|---|---|---|
@@ -51,9 +49,9 @@
 |- Score| 0 | 19 | 0 | 24 | 13 | 14 |
 |Total | 0 | -4 | 29 | -13 | -1 | -14 |
 
-The best concept is _**__Design-3__**_
+The best concept is **__Design-3__**
 
-### Justifications:-
+**Justifications**
 
 |Design no.| Objective | score given | Justification |
 | --- | --- | --- | --- |
