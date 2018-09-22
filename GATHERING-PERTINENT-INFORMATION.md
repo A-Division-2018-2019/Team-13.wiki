@@ -162,3 +162,13 @@ Gravity-Based Robotic Cloth Folding by Stephen Miller. sdavidmiller.com/octo/fil
 
 ![image](https://user-images.githubusercontent.com/42385089/45916502-f169bf80-be84-11e8-81c1-0177db01a453.png)
 
+ _**User system interaction**_
+
+| User | System |
+| --- | --- |
+| Insert veil |	Hold the veil |
+|	| Accept veil |	
+| Select the type of folding |	Accept the type of folding |
+|	| Fold the veil |
+|	| Dispense veil |
+
