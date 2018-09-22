@@ -1,7 +1,9 @@
-# Need Statement:
-It is generally seen during festivals & special occasions that all the clothing shops are very crowded. The salesman and the labourer find it difficult to entertain all the customers as organising the clothes simultaneously is a tedious task. Propose a solution for this problem.
+_****Need Statement****_
 
-                  Table 1 Brain Storming
+It is generally seen during festivals & special occasions that all the clothing shops are very crowded. The salesman and the labourers find it difficult to entertain all the customers as organising the clothes simultaneously is a tedious task. Propose a solution for this problem.
+
+_**Table 1 Brain Storming**_
+
 | Questions such as | This question helps the designer to |
 | --- | --- |
 |1. Where do you want to use the machine? | Establish client’s objectives |
@@ -25,7 +27,8 @@ It is generally seen during festivals & special occasions that all the clothing 
 |17. What other features are expected? |       |
 
 
-                Table 2 Literature survey
+**_Table 2 Literature survey_**
+
 | Observations from literary survey | requirements |
 | --- | --- |
 |1.Based on the requirements of customer the machine should be portable|The total weight of the machine should not exceed|
@@ -35,7 +38,7 @@ It is generally seen during festivals & special occasions that all the clothing 
 |4. Based on what other features are expected|	The machine should be able to do 2 types of folds|
 |5. Based on what will be run time of the machine| The machine should be able to run for 3hrs|
 
-                           Pair-Wise Comparison Chart
+_**Pair-Wise Comparison Chart**_
 
 |Goals|	Safety|	Affordable| User-friendly| Score|
 | --- | --- | --- | --- | --- |
@@ -44,7 +47,7 @@ It is generally seen during festivals & special occasions that all the clothing 
 |Affordable| 0 | x | 1 | 1 |
 |User-friendly|	0 | 0 |	x | 0 |
 
-                                Table 3 Objectives
+**_Table 3 Objectives_**
 
 |Sl no | Objectives |
 | --- | --- |
@@ -54,28 +57,32 @@ It is generally seen during festivals & special occasions that all the clothing 
 |4. | Cost effective. |
 |5. | Portable machine. |
 
-## Objectives
+>_Objectives_
+
 1.1-	Design a machine which will fold clothes neatly, and quickly in a clothes shop and arrange them. It should fold clothes semi automatically and should be cost effective and also portable. It should be user friendly and should be portable.
 
-                                            Table 4 Constraints
+_**Table 4 Constraints**_
+
 | Sl no | Constraints |
 | --- | --- |
 | 1.| Size should not exceed 2*1 feet.|
 | 2.| Weight of the machine should not exceed 4 kg.|
 | 3.| It should work continuously for at least 3 hrs.|
 
-## Objectives & Constraints:-
+>_Objectives & Constraints_
 
 1.2- Design a machine which will fold clothes neatly, and quickly in a clothes shop and arrange them. It should fold clothes semi automatically and should be cost effective and also portable. It should be user friendly and should be portable. The size of the machine should not be greater than 2x1 feet. It should be easily portable, i.e. it should weigh less than 4 kg. The machine should be long lasting. It should work continuously for nearly 3 hours. 
 
-                           Table 5 Functions
+
+_**Table 5 Functions**_
+
 |Sl no|	Functions|
 | --- | --- |
 |1.|	Receive the clothes.|
 |2.|	Fold the clothes.|
 |3.|	Dispense the folded cloth outside.|
 
-## Objectives, Constraints & Functions
+>_Objectives, Constraints & Functions_
 
 1.3- Design a machine which will fold clothes neatly, and quickly in a clothes shop and arrange them. It should fold clothes semi automatically and should be cost effective and also portable. It should be user friendly and should be portable.  The size of the machine should not be greater than 2x1 feet. It should be easily portable, i.e. it should weigh less than 4 kg. The machine should be long lasting. It should work continuously for nearly 3 hours.  The main functions are that the cloth folding machine will firstly accept the cloth. Then it will twist or fold the Veil .It should work fast and not consume much time. And it will dispense the clothes out of the machine after folding the entered cloth neatly.
 
