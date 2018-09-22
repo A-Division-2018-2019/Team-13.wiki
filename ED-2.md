@@ -114,7 +114,17 @@ _**MORPHOLOGICAL CHART**_
                                                  
 ![image](https://user-images.githubusercontent.com/42385089/45888376-87e1a680-bddb-11e8-8f81-67bcd4b6397f.png)		
 	
+ _**User system interaction**_
 
+| User | System |
+| --- | --- |
+| Insert veil |	Hold the veil |
+|	| Accept veil |	
+| Select the type of folding |	Accept the type of folding |
+|	| Fold the veil |
+|	| Dispense veil |
+
+	
                                                  	
 	
 
