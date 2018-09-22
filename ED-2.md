@@ -99,6 +99,8 @@ _**BLACK BOX REPRESENTATION**_
 
 ![image](https://user-images.githubusercontent.com/42385089/45884462-96c35b80-bdd1-11e8-97ba-641e5cf088f3.png)
 
+**GLASS BOX REPRESENTATION**
+
 ![image](https://user-images.githubusercontent.com/42385089/45917024-b66b8a00-be8c-11e8-91a8-81648c3720b6.png)
 
 _**MORPHOLOGICAL CHART**_
@@ -108,5 +110,12 @@ _**MORPHOLOGICAL CHART**_
 |Input|	Clip ,hold	|Place flatly|	Hook|	Drop inside the box|
 |Fold|	Roll|	Normal fold|	Twist|	Alternate inward, outward flow|
 |Dispense|	Platform lift|	Conveyor belt |	Open bottom platform|	Roll/slide down|
+
+                                                 
+![image](https://user-images.githubusercontent.com/42385089/45888376-87e1a680-bddb-11e8-8f81-67bcd4b6397f.png)		
+	
+
+                                                 	
+	
 
 
