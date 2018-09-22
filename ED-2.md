@@ -85,3 +85,16 @@ _**Table 5 Functions**_
 >_Objectives, Constraints & Functions_
 
 1.3- Design a machine which will fold clothes neatly, and quickly in a clothes shop and arrange them. It should fold clothes semi automatically and should be cost effective and also portable. It should be user friendly and should be portable.  The size of the machine should not be greater than 2x1 feet. It should be easily portable, i.e. it should weigh less than 4 kg. The machine should be long lasting. It should work continuously for nearly 3 hours.  The main functions are that the cloth folding machine will firstly accept the cloth. Then it will twist or fold the Veil .It should work fast and not consume much time. And it will dispense the clothes out of the machine after folding the entered cloth neatly.
+
+
+__**Table of List of inputs and outputs**__
+
+| Inputs | Outputs |
+| --- | --- |
+| 1. Electricity | Mechanical energy |
+| 2. Clothes (veil) | Folded clothes |
+| 3. Type of fold |	           |
+
+_**BLACK BOX REPRESENTATION**_
+
+![image](https://user-images.githubusercontent.com/42385089/45884462-96c35b80-bdd1-11e8-97ba-641e5cf088f3.png)
