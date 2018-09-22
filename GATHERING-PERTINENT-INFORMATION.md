@@ -9,10 +9,6 @@
 |COST ESTIMATION |
 |REFERENCES|
 |JOURNAL|
-|BLACK BOX REPRESENTATION|
-|USE CASE DIAGRAM|
-|USER SYSTEM INTERACTION| 
-|GLASS BOX REPRESENTATION|
 
 **_NEED STATEMENT 3_**
 
@@ -157,18 +153,3 @@ _**REFERENCES**_
 _**JOURNAL**_
 
 Gravity-Based Robotic Cloth Folding by Stephen Miller. sdavidmiller.com/octo/files/wafr2010.pdf
-
-![image](https://user-images.githubusercontent.com/42385089/45916439-fbd78980-be83-11e8-9137-28fd9b6089ae.png)
-
-![image](https://user-images.githubusercontent.com/42385089/45916502-f169bf80-be84-11e8-81c1-0177db01a453.png)
-
- _**User system interaction**_
-
-| User | System |
-| --- | --- |
-| Insert veil |	Hold the veil |
-|	| Accept veil |	
-| Select the type of folding |	Accept the type of folding |
-|	| Fold the veil |
-|	| Dispense veil |
-
