@@ -1,36 +1,25 @@
-# Contents
+ ****_Contents_****
+|         ---              |
+|NEED STATEMENT 3 (TEAM - 13)|
+|EXISTING SOLUTIONS| 
+|LIST OF COMPONENTS & SUB-COMPONENTS|
+|TABLE.1.INFORMATION COLLECTED FROM VARIOUS SOURCES[1][1.1]|
+|DIRECT SOLUTIONS|
+|OBSERVATION |
+|COST ESTIMATION |
+|REFERENCES|
+|JOURNAL|
+|BLACK BOX REPRESENTATION|
+|USE CASE DIAGRAM|
+|USER SYSTEM INTERACTION| 
+|GLASS BOX REPRESENTATION|
 
-|NEED STATEMENT 3 (TEAM - 13) | 2 |
+**_NEED STATEMENT 3_**
 
-|EXISTING SOLUTIONS | 2 |
-
-|LIST OF COMPONENTS & SUB-COMPONENTS | 5
-
-|TABLE.1.INFORMATION COLLECTED FROM VARIOUS SOURCES[1][1.1] | 5
-
-|DIRECT SOLUTIONS | 6
-
-|OBSERVATION | 6
-
-|COST ESTIMATION | 7
-
-|REFERENCES | 7
-
-|JOURNAL | 8
-
-|BLACK BOX REPRESENTATION | 9
-
-|USE CASE DIAGRAM | 9
-
-|USER SYSTEM INTERACTION | 10
-
-|GLASS BOX REPRESENTATION | 11
-
-# NEED STATEMENT 3 (TEAM - 13)
 It is generally seen during festivals and special occasions that all the clothing shops are very crowded. The salesman and the labours find it difficult to entertain all the customers as organizing the clothes simultaneously is a tedious task. Propose a solution for this problem.
 
+ _**Existing Solutions**_
 
-# Existing Solutions
 1. 	
  ![image](https://user-images.githubusercontent.com/42385089/45884849-8fe91880-bdd2-11e8-94ab-32690e8ac3c6.png)
 Fig.1.Handmade cloth folding machine[1]
@@ -82,7 +71,7 @@ The machine folds T-shirt and this way prepares it for packing. Designed, constr
 
 
 
-# LIST OF COMPONENTS & SUB-COMPONENTS
+_**LIST OF COMPONENTS & SUB-COMPONENTS**_
 
 1.	Carton box
 2.	Gears
@@ -93,7 +82,8 @@ The machine folds T-shirt and this way prepares it for packing. Designed, constr
 7.	Plastic Boards
 
 
-# TABLE.1.INFORMATION COLLECTED FROM VARIOUS SOURCES[1][1.1]
+_**TABLE.1.INFORMATION COLLECTED FROM VARIOUS SOURCES[1][1.1]**_
+
 | Sl. No.| Components or parts used | Mechanism/working principle identified | Links |
 | --- | --- | --- | --- |
 |    | Electronics  / Mechanical|     |     |
@@ -109,7 +99,7 @@ The machine folds T-shirt and this way prepares it for packing. Designed, constr
 Fig 8 : Veil Folded and hanged with the help of knot.
 
 
-# DIRECT SOLUTIONS
+**_DIRECT SOLUTIONS_**
 
 
 1.	
@@ -129,7 +119,7 @@ MiracleFold Laundry Folder Clothes T-Shirts Pants Towels.
 
 
 
-# OBSERVATION
+_**OBSERVATION**_
 
 1.	There are no such devices found in local market that can fold the clothes.
 2.	In online market, the cloth folding machines are available. 
@@ -146,13 +136,13 @@ Example:- https://www.amazon.com/   (Amazon Market).
                  Fig.10.Long Fabric Folding Machine
 5.	Large shops like Gangavati Silk Palace, Preeti Silks. etc hire labours for folding clothes.
 
-# COST ESTIMATION 
+_**COST ESTIMATION**_ 
  
 1.	Handmade Machines costs up to Rs. 3,000 online.
 2.	Automated Machines costs up to Rs. 51,000
 3.	Manually operated machines can be made at home costing up to 500 INR
 
-# REFERENCES
+_**REFERENCES**_
 
 
 1.	How To Make A T-Shirt Folding Machine / Tutorial, Crazy Experimenter, Published on Mar 20, 2016, https://youtu.be/cv7y2n0fOhw
@@ -164,6 +154,7 @@ Example:- https://www.amazon.com/   (Amazon Market).
 7.	Pneumatic automatic T-Shirt Folder, Christopher S ,Published on Apr 12, 2011,  https://youtu.be/Kh64uz0VzFo
 8.	Miraclefold laundry folder clothes t-shirts pants towels organizer fast easy and fun time saver (blue), by miracle fold,https://amazon.com/miraclefoldlaundaryclothesoraganiser
 
-## JOURNAL
+_**JOURNAL**_
+
 Gravity-Based Robotic Cloth Folding by Stephen Miller. sdavidmiller.com/octo/files/wafr2010.pdf
 
