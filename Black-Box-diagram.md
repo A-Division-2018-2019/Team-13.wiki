@@ -1,6 +1,5 @@
 
-***
-__**Table 1 List of inputs and outputs**__
+__**Table of List of inputs and outputs**__
 
 | Inputs | Outputs |
 | --- | --- |
@@ -11,14 +10,3 @@ __**Table 1 List of inputs and outputs**__
 _**BLACK BOX REPRESENTATION**_
 
 ![image](https://user-images.githubusercontent.com/42385089/45884462-96c35b80-bdd1-11e8-97ba-641e5cf088f3.png)
-
-
-
-
-
-
-
-
-
-
-***
