@@ -1,4 +1,4 @@
-# MORPHOLOGICAL CHART
+_**MORPHOLOGICAL CHART**_
 
 |Functions|	M1|	M2|	M3|	M4|
 | --- | --- | --- | --- | --- |
