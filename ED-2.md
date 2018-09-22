@@ -98,3 +98,6 @@ __**Table of List of inputs and outputs**__
 _**BLACK BOX REPRESENTATION**_
 
 ![image](https://user-images.githubusercontent.com/42385089/45884462-96c35b80-bdd1-11e8-97ba-641e5cf088f3.png)
+
+![image](https://user-images.githubusercontent.com/42385089/45917024-b66b8a00-be8c-11e8-91a8-81648c3720b6.png)
+
