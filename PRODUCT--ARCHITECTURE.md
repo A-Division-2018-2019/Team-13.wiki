@@ -23,9 +23,8 @@
 
 
  ***_Designs_***
-
-|Design 1:- Twisting veil.|
 |          -             |
+|Design 1:- Twisting veil.|
 |Design 2:- Flap folding veil|
 |Design 3:- Rolling veil|
 |Design 4:- Alternate folding pattern|
@@ -81,14 +80,14 @@ The best concept is **__Design-3__**
 | 4  | Cost effective| -7|It may cost more because complex folding frames need to be used|
 |    | Portable| 6| It may weigh less if plastic frames are used|
 |    |Semi-automated|5| Because once we place veil it will fold automatically|
-|----|---------------------------------|----|----------|
+|----|----------------------|----|----------|
 |    | User friendly|0| Because the placing mechanism is same as datum|
 |    | Safety |0| Here also we have to place the same way|
 |    | Fold veil neatly|7|Swirling is more neat folding method for veil than datum |
 | 5  | Cost effective |-7|Because cost of devices used may be high|
 |    | Portable |-6| Because of many motors and other devices it may weigh high|
 |    |Semi automated|5|Because it will do all swirling and placing operation by  itself|
-|----|--------------------------|-------|---------------|
+|----|------------------------|-------|---------------|
 |    | User friendly|0 |Because placing veil takes same effort as in datum|
 |    | Safety|8| Because we have to just place veil on the platform|
 |    | Fold veil neatly|-14|Because when flaps fold it will not assure that veil will fold properly along with it|
