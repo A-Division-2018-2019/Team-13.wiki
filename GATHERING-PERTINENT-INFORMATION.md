@@ -160,3 +160,5 @@ Gravity-Based Robotic Cloth Folding by Stephen Miller. sdavidmiller.com/octo/fil
 
 ![image](https://user-images.githubusercontent.com/42385089/45916439-fbd78980-be83-11e8-9137-28fd9b6089ae.png)
 
+![image](https://user-images.githubusercontent.com/42385089/45916502-f169bf80-be84-11e8-81c1-0177db01a453.png)
+
