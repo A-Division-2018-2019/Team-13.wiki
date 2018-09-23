@@ -45,7 +45,7 @@
 |Semi-automated| Datum | - | + | + | + | 0 |
 |+ Score| 0 | 15 | 29 | 11 | 12 | 21 |
 |- Score| 0 | 19 | 0 | 24 | 13 | 14 |
-|Total | 0 | -4 | 29 | -13 | -1 | -14 |
+|Total | 0 | -4 | 29 | -13 | -1 | 7 |
 
 The best concept is **__Design-3__**
 
