@@ -5,13 +5,13 @@ It is generally seen during festivals & special occasions that all the clothing 
 _**Table 1 Brain Storming**_
 
 | Questions such as | This question helps the designer to |
-|     |     |
+| --- | --- |
 |1. Where do you want to use the machine? | Establish client’s objectives |
 |2. How will the machine be used? |       |	
 |3. What should be the budget of the machine?|     |	
 |4. What kind of cloth does it fold? |      |	
 |5. Do you want the machine to run on only electricity?	|     |
-|     |     |
+| --- | --- |
 |6. What is the maximum weight of the machine? | Identify constraints |
 |7. What will be the run time of the machine? |    |
 |8. Which material should be used to design the machine?|     |	
