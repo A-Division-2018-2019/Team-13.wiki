@@ -93,7 +93,7 @@ __**Table of List of inputs and outputs**__
 | --- | --- |
 | 1. Electricity | Mechanical energy |
 | 2. Clothes (veil) | Folded clothes |
-| 3. Type of fold |	           |
+| 3. Type of fold |	             |
 
 _**BLACK BOX REPRESENTATION**_
 
