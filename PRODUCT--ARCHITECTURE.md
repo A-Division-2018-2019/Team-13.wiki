@@ -100,32 +100,38 @@ The best concept is **__Design 6__**
 
 | Sl.no | Sub function |
 | --- | --- |
-| S1 | Receiving veil |
-| S2 | Folding veil |
-| S3 | Dispense veil |
+| S1 | Receiving veil by the means of clips |
+| S2 | Folding veil by means of flaps |
+| S3 | Dispense veil by means of a suitable dispenser |
 
 **System Interaction**
 
-|   | Inteactrion | S2 | S3 |
+|   | Interaction | S2 | S3 |
 |----|----|----|----|
-|   | Data |     |     |
+|   | Data |    |     |
 | S1 | Material |   |    |
 |    | Energy |    |    |
 |    | Spatial |    |    |
 
-|   | Inteactrion | S1 | S3 |
+>_Table 1_
+
+|   | Interaction | S1 | S3 |
 |----|----|----|----|
 |   | Data |     |     |
 | S2 | Material |   |    |
 |    | Energy |    |    |
 |    | Spatial |    |    |
 
-|   | Inteactrion | S1 | S2 |
+>_Table 2_
+
+|   | Interaction | S1 | S2 |
 |----|----|----|----|
 |   | Data |     |     |
 | S3 | Material |   |    |
 |    | Energy |    |    |
 |    | Spatial |    |    |
+
+>_Table 3_
 
 ### **Justification**
 
