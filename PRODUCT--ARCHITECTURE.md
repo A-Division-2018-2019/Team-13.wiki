@@ -1,3 +1,7 @@
+# Function Tree
+
+![screenshot 7](https://user-images.githubusercontent.com/42400999/46082758-71fa2a00-c1bd-11e8-828a-cf70a7946661.png) 
+
 **Below are the identified and prioritised objectives**
 |   ----   |
 |1. User friendly|
@@ -30,11 +34,6 @@
 |Design 4:- Alternate folding pattern|
 |Design 5:- swirling |
 |Design 6:- Rectangular rolling |
-
-#Function Tree
-
-![](![screenshot 7](https://user-images.githubusercontent.com/42400999/46082758-71fa2a00-c1bd-11e8-828a-cf70a7946661.png)) 
-
 
 **PUGH CHART**
 
