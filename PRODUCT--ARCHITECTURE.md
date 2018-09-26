@@ -108,31 +108,64 @@ The best concept is **__Design 6__**
 
 |   | Interaction | S2 | S3 |
 |----|----|----|----|
-|   | Data |    |     |
-| S1 | Material |   |    |
-|    | Energy |    |    |
-|    | Spatial |    |    |
+|   | Data |  ✔   |  ❌    |
+| S1 | Material | ✔   |  ✔   |
+|    | Energy |  ✔   |  ❌   |
+|    | Spatial |  ✔   |  ❌   |
 
 >_Table 1_
 
 |   | Interaction | S1 | S3 |
 |----|----|----|----|
-|   | Data |     |     |
-| S2 | Material |   |    |
-|    | Energy |    |    |
-|    | Spatial |    |    |
+|   | Data |  ✔    |  ✔    |
+| S2 | Material |  ✔  |   ✔  |
+|    | Energy |  ❌   |   ❌  |
+|    | Spatial |  ✔   |  ✔   |
 
 >_Table 2_
 
 |   | Interaction | S1 | S2 |
 |----|----|----|----|
-|   | Data |     |     |
-| S3 | Material |   |    |
-|    | Energy |    |    |
-|    | Spatial |    |    |
+|   | Data |  ❌    |   ✔   |
+| S3 | Material |  ❌  |   ✔  |
+|    | Energy |   ❌  |  ❌   |
+|    | Spatial | ❌    |  ✔   |
 
 >_Table 3_
 
 ### **Justification**
+
+>_Table 1_
+
+| Sub-function| Interaction | Explaination |
+|----|----|----|
+|    | Data | the veil is accepted and signals are sent to S2 |
+|S1->S2| Material | veil is transferred |
+|    | Energy | Energy in the form of motor activation |
+|     | Spatial | the cliffs that are present on the flaps which will receive and fold the veil |
+|----|----|----|----|
+|    | Data | No data is sent directly |
+|S1->S3| Material | The veil flows from S1 to S3 through S2 |
+|      | Energy | No energy is sent |
+|      | Spatial | they are not connected by any hinges or cliffs |
+
+>_Table 2_
+
+| Sub-function| Interaction | Explaination |
+|----|----|----|
+|    | Data | From S1, S2 receives data such as the veil is clipped |
+|S2->S1 | material | Veil is received |
+|     | Energy | No energy is received |
+|     | Spatial | Connected as clips are placed on flaps |
+|----|----|----|
+|    | Data | Dispensing system is activated |
+|S2->S3 | material | Veil is sent |
+|     | Energy | No energy is sent |
+|     | Spatial | Dispenser and folding flaps are connected by hinges and screws |
+
+>_Table 3_
+
+| Sub-function| Interaction | Explaination |
+|----|----|----|
 
 
