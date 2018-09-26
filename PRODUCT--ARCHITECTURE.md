@@ -167,5 +167,23 @@ The best concept is **__Design 6__**
 
 | Sub-function| Interaction | Explaination |
 |----|----|----|
+|    | Data | no data is sent |
+|S3->S1 | Material | veil is sent from S1 to S3 then S2 |
+|    | Energy | No energy is sent |
+|    | Spatial | Dispensing systems etc are interconnected |
+|----|----|----|
+|    | Data | S2 initializes the dispensing system |
+|S3->S2 | Material | From S2 veil flows to S3 |
+|    | Energy | There is no transfer of energy |
+| |Spatial|S3 and S2 are interconnected as S2 is folding and S3 is dispensing system which is immidiate next function|
 
+_**COMPONENT HIERARCHY**_
+
+|The components used are|
+|-----|
+|belt|
+|compressible pins|
+|flaps|
+|clamps|
+|dispenser|
 
