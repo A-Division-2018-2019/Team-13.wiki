@@ -1,6 +1,3 @@
-# Function Tree
-
-![screenshot 7](https://user-images.githubusercontent.com/42400999/46082758-71fa2a00-c1bd-11e8-828a-cf70a7946661.png) 
 
 **Below are the identified and prioritised objectives**
 |   ----   |
@@ -39,17 +36,17 @@
 
 |Objectives| design 1| design 2 | design 3 | design 4 | design 5 | design 6 |
 |---|---|---|---|---|---|---|
-|User friendly| Datum| 0 | + | - | 0 | 0|
-|Safety| Datum| + | + | - | 0 | + |
-|Fold veil neatly| Datum | -- | + | 0 | + | -- |
-|Cost effective| Datum | + | 0 | - | - | + |
-|Portable| Datum| 0 | 0 | + | - | + |
-|Semi-automated| Datum | - | + | + | + | 0 |
-|+ Score| 0 | 15 | 29 | 11 | 12 | 21 |
-|- Score| 0 | 19 | 0 | 24 | 13 | 14 |
-|Total | 0 | -4 | 29 | -13 | -1 | 7 |
+|User friendly| Datum| 0 | 0 | - | 0 | + |
+|Safety| Datum| + | + | + | 0 | - |
+|Fold veil neatly| Datum | -- | -- | 0 | + | + |
+|Cost effective| Datum | + | + | - | - | 0 |
+|Portable| Datum| 0 | + | + | - | 0 |
+|Semi-automated| Datum | - | 0 | + | + | + |
+|+ Score| 0 | 15 | 21 | 11 | 12 | 29 |
+|- Score| 0 | 19 | 14 | 24 | 13 | 0 |
+|Total | 0 | -4 | 7 | -13 | -1 | 29 |
 
-The best concept is **__Design-3__**
+The best concept is **__Design 6__**
 
 **Justifications**
 
@@ -96,3 +93,40 @@ The best concept is **__Design-3__**
 | 6  | Cost effective|7| Because no much complex mechanism used  in this|
 |    | Portable| 6| Because flaps will not weigh much|
 |    | Semi-automated|0|Because datum and this design are same in this case| 
+
+**Function Tree**
+
+![screenshot 7](https://user-images.githubusercontent.com/42400999/46082758-71fa2a00-c1bd-11e8-828a-cf70a7946661.png) 
+
+| Sl.no | Sub function |
+| --- | --- |
+| S1 | Receiving veil |
+| S2 | Folding veil |
+| S3 | Dispense veil |
+
+**System Interaction**
+
+|   | Inteactrion | S2 | S3 |
+|----|----|----|----|
+|   | Data |     |     |
+| S1 | Material |   |    |
+|    | Energy |    |    |
+|    | Spatial |    |    |
+
+|   | Inteactrion | S1 | S3 |
+|----|----|----|----|
+|   | Data |     |     |
+| S2 | Material |   |    |
+|    | Energy |    |    |
+|    | Spatial |    |    |
+
+|   | Inteactrion | S1 | S2 |
+|----|----|----|----|
+|   | Data |     |     |
+| S3 | Material |   |    |
+|    | Energy |    |    |
+|    | Spatial |    |    |
+
+### **Justification**
+
+
