@@ -133,9 +133,8 @@ The best concept is **__Design 6__**
 
 >_Table 3_
 
-### **Justification**
+**Justification**
 
->_Table 1_
 
 | Sub-function| Interaction | Explaination |
 |----|----|----|
@@ -149,7 +148,7 @@ The best concept is **__Design 6__**
 |      | Energy | No energy is sent |
 |      | Spatial | they are not connected by any hinges or cliffs |
 
->_Table 2_
+>_Table 1_
 
 | Sub-function| Interaction | Explaination |
 |----|----|----|
@@ -163,7 +162,7 @@ The best concept is **__Design 6__**
 |     | Energy | No energy is sent |
 |     | Spatial | Dispenser and folding flaps are connected by hinges and screws |
 
->_Table 3_
+>_Table 2_
 
 | Sub-function| Interaction | Explaination |
 |----|----|----|
@@ -176,6 +175,8 @@ The best concept is **__Design 6__**
 |S3->S2 | Material | From S2 veil flows to S3 |
 |    | Energy | There is no transfer of energy |
 | |Spatial|S3 and S2 are interconnected as S2 is folding and S3 is dispensing system which is immidiate next function|
+
+>_Table 3_
 
 _**LIST OF COMPONENTS USED**_
 
