@@ -177,13 +177,19 @@ The best concept is **__Design 6__**
 |    | Energy | There is no transfer of energy |
 | |Spatial|S3 and S2 are interconnected as S2 is folding and S3 is dispensing system which is immidiate next function|
 
-_**COMPONENT HIERARCHY**_
+_**LIST OF COMPONENTS USED**_
 
 |The components used are|
-|-----|
+|------|
 |belt|
 |compressible pins|
 |flaps|
 |clamps|
 |dispenser|
+|Arduino|
+|Motors|
+
+_**COMPONENT HIERARCHY**_
+
+![image](https://user-images.githubusercontent.com/42385089/46399857-8e92e680-c716-11e8-85d8-e0aa61c5aa5d.png)
 
