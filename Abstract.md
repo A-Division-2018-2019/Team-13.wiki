@@ -1,4 +1,4 @@
-## Title:  V FOLDER
+## Name:  V FOLDER
 
  Anyone who has waited in a long line in a clothes shop knows how much time the shopkeepers waste in folding and packing of clothes. So if we can somehow reduce the time consumed in folding of clothes in big shops then there will be no need for people to wait in a long line and waste their time.
 
