@@ -4,7 +4,7 @@
 ![image](https://user-images.githubusercontent.com/42385089/49462648-96f1c580-f81c-11e8-84c2-e6c23358188e.png)
 
 ### Circuit diagram
-![image](https://user-images.githubusercontent.com/42385089/49453277-d0b8d100-f808-11e8-8efd-4dbe7ca435d5.png)
+![image](https://user-images.githubusercontent.com/42385089/49464773-e38bcf80-f821-11e8-866c-a6cef9d2bbc0.png)
 
 ### Bill Of Materials
 ![image](https://user-images.githubusercontent.com/42385089/49456925-e5e52e00-f80f-11e8-9b75-94ad8e46cdac.png)
