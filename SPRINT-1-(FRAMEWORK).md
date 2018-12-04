@@ -17,3 +17,4 @@
 ![image](https://user-images.githubusercontent.com/42385089/49463111-a4f41600-f81d-11e8-82db-8849615a945a.png)
 
 ## **Sprint testing**
+![image](https://user-images.githubusercontent.com/42385089/49464148-23ea4e00-f820-11e8-889c-6121b033d2ed.png)
