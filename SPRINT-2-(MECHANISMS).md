@@ -11,3 +11,5 @@
 ![image](https://user-images.githubusercontent.com/42385089/49466209-7bd78380-f825-11e8-9e58-1abf089fea6d.png)
 
 ## **Sprint building**
+
+![image](https://user-images.githubusercontent.com/42385089/49490312-6722dc00-f875-11e8-866c-718d0f3fb4ee.png)
