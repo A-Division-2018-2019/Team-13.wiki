@@ -13,3 +13,7 @@
 ## **Sprint building**
 
 ![image](https://user-images.githubusercontent.com/42385089/49490312-6722dc00-f875-11e8-866c-718d0f3fb4ee.png)
+
+## **Sprint testing**
+
+![image](https://user-images.githubusercontent.com/42385089/49490493-532baa00-f876-11e8-9d2c-614333afc267.png)
