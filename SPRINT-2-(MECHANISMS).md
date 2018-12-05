@@ -1,6 +1,7 @@
 ## **Sprint planning**
 
 ### Flow chart
+![image](https://user-images.githubusercontent.com/42385089/49490268-32168980-f875-11e8-94cc-3266f7944bea.png)
 
 ### Extended electronic circuit diagram
 ![image](https://user-images.githubusercontent.com/42385089/49464467-f520a780-f820-11e8-96b2-e50686c0088f.png)
